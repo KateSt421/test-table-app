@@ -1,0 +1,255 @@
+.data-table {
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.02);
+  border: 1px solid #f0f4fa;
+}
+
+.data-table .ant-table {
+  background: transparent;
+}
+
+.data-table .ant-table-thead > tr > th {
+  background: #f9fbfd;
+  color: #2c3e50;
+  font-weight: 600;
+  font-size: 14px;
+  border-bottom: 1.5px solid #e6edf5;
+  padding: 16px 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  user-select: none;
+}
+
+.data-table .ant-table-tbody > tr > td {
+  padding: 16px 16px;
+  transition: background-color 0.2s ease;
+  border-bottom: 1px solid #f0f4fa;
+  color: #3f4d66;
+  font-size: 14px;
+}
+
+.data-table .ant-table-tbody > tr:hover > td {
+  background: #f5f9ff;
+}
+
+.data-table .ant-table-tbody > tr:last-child > td {
+  border-bottom: none;
+}
+
+.data-table .ant-table-column-sorter {
+  color: #a0b8cc;
+}
+
+.data-table .ant-table-column-sorter-up.active,
+.data-table .ant-table-column-sorter-down.active {
+  color: #5f7d9c;
+}
+
+.mobile-table-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 4px 0;
+}
+
+.mobile-card {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  border: 1px solid #edf2f7;
+  transition: all 0.2s ease;
+  animation: cardFadeIn 0.3s ease-out;
+}
+
+.mobile-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.06);
+  border-color: #cbd5e0;
+}
+
+.mobile-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed #e2e8f0;
+}
+
+.mobile-card-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: #1e293b;
+  flex: 1;
+  margin-right: 12px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mobile-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.mobile-card-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 4px 0;
+}
+
+.mobile-card-label {
+  font-size: 14px;
+  color: #64748b;
+  font-weight: 500;
+  min-width: 70px;
+}
+
+.mobile-card-value {
+  font-size: 14px;
+  color: #334155;
+  font-weight: 600;
+  text-align: right;
+  flex: 1;
+  margin-left: 12px;
+}
+
+.mobile-value-badge {
+  background: linear-gradient(135deg, #f1f5f9 0%, #e9eef3 100%);
+  padding: 4px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+@keyframes cardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.mobile-card:nth-child(1) {
+  animation-delay: 0.05s;
+}
+
+.mobile-card:nth-child(2) {
+  animation-delay: 0.1s;
+}
+
+.mobile-card:nth-child(3) {
+  animation-delay: 0.15s;
+}
+
+.mobile-card:nth-child(4) {
+  animation-delay: 0.2s;
+}
+
+.mobile-card:nth-child(5) {
+  animation-delay: 0.25s;
+}
+
+.mobile-table-empty {
+  text-align: center;
+  padding: 40px 20px;
+  background: white;
+  border-radius: 16px;
+  border: 2px dashed #e2e8f0;
+}
+
+.mobile-table-empty p {
+  color: #94a3b8;
+  font-size: 15px;
+  margin: 0;
+}
+
+@media screen and (min-width: 671px) and (max-width: 1024px) {
+  .data-table .ant-table-thead > tr > th,
+  .data-table .ant-table-tbody > tr > td {
+    padding: 14px 12px;
+    font-size: 13.5px;
+  }
+}
+
+@media screen and (min-width: 671px) and (max-width: 768px) {
+  .data-table .ant-table-thead > tr > th {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+
+  .data-table .ant-table-tbody > tr > td {
+    padding: 12px 10px;
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .mobile-card {
+    padding: 14px;
+    border-radius: 14px;
+  }
+
+  .mobile-card-header {
+    margin-bottom: 10px;
+    padding-bottom: 10px;
+  }
+
+  .mobile-card-title {
+    font-size: 15px;
+  }
+
+  .mobile-card-label {
+    font-size: 13px;
+    min-width: 65px;
+  }
+
+  .mobile-card-value {
+    font-size: 13px;
+  }
+
+  .mobile-value-badge {
+    padding: 3px 10px;
+    font-size: 13px;
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .mobile-card-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .mobile-card-title {
+    margin-right: 0;
+    white-space: normal;
+    word-break: break-word;
+  }
+
+  .mobile-card-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .mobile-card-label {
+    min-width: auto;
+  }
+
+  .mobile-card-value {
+    margin-left: 0;
+    text-align: left;
+    width: 100%;
+  }
+}

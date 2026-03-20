@@ -1,0 +1,136 @@
+.custom-modal .ant-modal-content {
+  border-radius: 24px;
+  overflow: hidden;
+  box-shadow:
+    0 25px 50px -12px rgba(0, 0, 0, 0.15),
+    0 8px 20px -8px rgba(0, 0, 0, 0.08);
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.custom-modal .ant-modal-header {
+  background: #ffffff;
+  padding: 24px 28px;
+  border-bottom: 1px solid #f0f4fa;
+}
+
+.custom-modal .ant-modal-title {
+  color: #2c3e50 !important;
+  font-size: 1.25em;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+.custom-modal .ant-modal-close {
+  color: #7f8fa4;
+  transition: all 0.2s ease;
+  top: 20px;
+  right: 24px;
+}
+
+.custom-modal .ant-modal-close:hover {
+  color: #2c3e50;
+  background: #f0f4fa;
+  border-radius: 10px;
+}
+
+.custom-modal .ant-modal-body {
+  padding: 28px 28px 24px;
+}
+
+.custom-modal .ant-modal-footer {
+  padding: 20px 28px 24px;
+  border-top: 1px solid #f0f4fa;
+  margin-top: 0;
+}
+
+.custom-modal .ant-modal-footer .ant-btn {
+  height: 42px;
+  padding: 0 24px;
+  font-size: 14px;
+  font-weight: 500;
+  border-radius: 12px;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateZ(0);
+  border: 1.5px solid transparent;
+}
+
+.custom-modal .ant-modal-footer .ant-btn-default {
+  border-color: #e2e8f0;
+  color: #5a6b82;
+  background: white;
+}
+
+.custom-modal .ant-modal-footer .ant-btn-default:hover {
+  border-color: #a0bbd9;
+  color: #2c3e50;
+  background: #f9fbfd;
+  transform: translateY(-1px) translateZ(0);
+}
+
+.custom-modal .ant-modal-footer .ant-btn-primary {
+  background: linear-gradient(135deg, #5f7d9c 0%, #4f6d8c 100%);
+  border: none;
+  box-shadow: 0 4px 12px rgba(79, 109, 138, 0.15);
+}
+
+.custom-modal .ant-modal-footer .ant-btn-primary:hover {
+  transform: translateY(-1px) translateZ(0);
+  box-shadow: 0 8px 20px rgba(79, 109, 138, 0.2);
+  background: linear-gradient(135deg, #4f6d8c 0%, #3f5a77 100%);
+}
+
+.custom-modal .ant-modal-footer .ant-btn-primary:active {
+  transform: translateY(0) translateZ(0);
+  box-shadow: 0 2px 8px rgba(79, 109, 138, 0.15);
+}
+
+.custom-modal .ant-modal {
+  animation: modalFadeIn 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  will-change: transform, opacity;
+}
+
+@keyframes modalFadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(-20px) translateZ(0) scale(0.98);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) translateZ(0) scale(1);
+  }
+}
+
+@media (max-width: 768px) {
+  .custom-modal {
+    max-width: 92% !important;
+    margin: 16px auto !important;
+  }
+
+  .custom-modal .ant-modal-header {
+    padding: 18px 20px;
+  }
+
+  .custom-modal .ant-modal-body {
+    padding: 20px 20px 16px;
+  }
+
+  .custom-modal .ant-modal-footer {
+    padding: 16px 20px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .custom-modal .ant-modal-footer {
+    flex-direction: column-reverse;
+    gap: 8px;
+  }
+
+  .custom-modal .ant-modal-footer .ant-btn {
+    width: 100%;
+    margin-left: 0 !important;
+  }
+}
